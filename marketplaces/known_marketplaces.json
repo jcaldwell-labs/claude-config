@@ -1,0 +1,45 @@
+{
+  "$schema": "./marketplaces-schema.json",
+  "version": "1.0.0",
+  "description": "Claude Code marketplace registry - unified across Windows and WSL",
+  "lastUpdated": "2026-01-12",
+  "prdReference": "Plugin PRD §6.1",
+  "marketplaces": {
+    "claude-plugins-official": {
+      "source": "anthropics/claude-plugins-official",
+      "type": "github",
+      "priority": "P0",
+      "description": "Official Anthropic plugins",
+      "required": true
+    },
+    "accesso-claude-code": {
+      "source": "accesso/accesso-claude-code",
+      "type": "github",
+      "priority": "P0",
+      "description": "Team PaymentService tools",
+      "required": true,
+      "private": true
+    },
+    "anthropic-agent-skills": {
+      "source": "anthropics/skills",
+      "type": "github",
+      "priority": "P1",
+      "description": "Document and example skills",
+      "required": false
+    },
+    "my-grid": {
+      "source": "jcaldwell-labs/my-grid",
+      "type": "github",
+      "priority": "P1",
+      "description": "Grid dashboard integration",
+      "required": false
+    },
+    "claude-workflow": {
+      "source": "CloudAI-X/claude-workflow-v2",
+      "type": "github",
+      "priority": "P2",
+      "description": "Universal workflow tools",
+      "required": false
+    }
+  }
+}

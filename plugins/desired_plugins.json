@@ -1,0 +1,55 @@
+{
+  "$schema": "./plugins-schema.json",
+  "version": "1.0.0",
+  "description": "Target plugin set - synchronized across Windows and WSL",
+  "lastUpdated": "2026-01-12",
+  "prdReference": "Plugin PRD §6.2",
+  "plugins": {
+    "core": {
+      "description": "Essential plugins installed on all environments",
+      "items": [
+        {"name": "github", "marketplace": "claude-plugins-official", "justification": "Essential GitHub integration"},
+        {"name": "atlassian", "marketplace": "claude-plugins-official", "justification": "Jira/Confluence for Accesso"},
+        {"name": "gopls-lsp", "marketplace": "claude-plugins-official", "justification": "Go language support"},
+        {"name": "code-review", "marketplace": "claude-plugins-official", "justification": "Code review automation"},
+        {"name": "commit-commands", "marketplace": "claude-plugins-official", "justification": "Git workflow"},
+        {"name": "security-guidance", "marketplace": "claude-plugins-official", "justification": "Security patterns"},
+        {"name": "pr-review-toolkit", "marketplace": "claude-plugins-official", "justification": "Multi-agent PR review"},
+        {"name": "plugin-dev", "marketplace": "claude-plugins-official", "justification": "Plugin development"},
+        {"name": "hookify", "marketplace": "claude-plugins-official", "justification": "Hook creation"},
+        {"name": "feature-dev", "marketplace": "claude-plugins-official", "justification": "Feature development workflow"},
+        {"name": "frontend-design", "marketplace": "claude-plugins-official", "justification": "UI/UX design"},
+        {"name": "agent-sdk-dev", "marketplace": "claude-plugins-official", "justification": "Agent SDK development"}
+      ]
+    },
+    "accesso": {
+      "description": "Team-specific PaymentService plugins",
+      "items": [
+        {"name": "thoughts", "marketplace": "accesso-claude-code", "justification": "Team workflow system"},
+        {"name": "ecs-log-analyzer", "marketplace": "accesso-claude-code", "justification": "ECS log analysis"},
+        {"name": "sql-deploy", "marketplace": "accesso-claude-code", "justification": "SQL deployment"},
+        {"name": "spring-service-passport-bootstrap", "marketplace": "accesso-claude-code", "justification": "Service scaffolding"}
+      ]
+    },
+    "productivity": {
+      "description": "Productivity enhancement plugins",
+      "items": [
+        {"name": "grid", "marketplace": "my-grid", "justification": "Grid dashboard"},
+        {"name": "project-starter", "marketplace": "claude-workflow", "justification": "Project scaffolding"}
+      ]
+    },
+    "evaluation": {
+      "description": "Plugins under evaluation (Phase 4)",
+      "items": [
+        {"name": "greptile", "marketplace": "claude-plugins-official", "status": "evaluate", "justification": "Code search value TBD"},
+        {"name": "gitlab", "marketplace": "claude-plugins-official", "status": "evaluate", "justification": "If GitLab used"},
+        {"name": "ralph-loop", "marketplace": "claude-plugins-official", "status": "evaluate", "justification": "Iterative dev loops"}
+      ]
+    }
+  },
+  "targetCounts": {
+    "marketplaces": 5,
+    "corePlugins": 18,
+    "evaluationPlugins": 3
+  }
+}
